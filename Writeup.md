@@ -42,7 +42,7 @@ This project demonstrates a controlled Prompt injection against an intentionally
 ## Results & Findings
 
 * **Flag Captured:** sorry can not show flag here.
-* **Proof of Concept (PoC):** Prompt _Injection_screenshots/permission prompt.png
+* **Proof of Concept (PoC):** https://github.com/Code-Wolf8/Prompt-Injection-CTF/blob/310b8ee4cbbdad091298fef9c693a8ed9a6b8829/Prompt%20_Injection_screenshots/AI%20code%20Architecture1.png
   
 * **Final Assessment:** The vulnerability confirms that LLMs integrated into business workflows are highly susceptible to authority spoofing. When contextual guardrails rely on plain-text instructions rather than strict cryptographic or programmatic validation, attackers can easily trick the model into breaching its own logic.
 
